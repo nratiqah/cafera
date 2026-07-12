@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "202209662243",
+    "project_id": "caferabookingsystem",
+    "storage_bucket": "caferabookingsystem.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202209662243:android:2ff04f84aff876c726e896",
+        "android_client_info": {
+          "package_name": "com.example.cafra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCa3oQMig2KDLniai-Y5wVL885YziKadY0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

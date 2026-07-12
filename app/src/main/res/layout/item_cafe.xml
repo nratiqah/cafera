@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="220dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="15dp"
+    android:orientation="vertical"
+    android:background="@drawable/edit_text_background"
+    android:padding="10dp"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Cafe Image -->
+
+    <ImageView
+        android:id="@+id/imgCafe"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/brew_and_beans" />
+
+    <!-- Cafe Name -->
+
+    <TextView
+        android:id="@+id/txtCafeName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:text="Brew and Beans"
+        android:textColor="#000000"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Rating -->
+
+    <TextView
+        android:id="@+id/txtRating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="⭐ 4.8"
+        android:textColor="#8B5E3C"
+        android:textStyle="bold" />
+
+    <!-- Address -->
+
+    <TextView
+        android:id="@+id/txtAddress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:text="📍 Shah Alam"
+        android:textColor="#777777"
+        android:textSize="13sp" />
+
+</LinearLayout>

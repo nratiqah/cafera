@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Header -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <ImageButton
+                    android:id="@+id/btnBack"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:background="@android:color/transparent"
+                    android:contentDescription="Back"
+                    android:src="@android:drawable/ic_media_previous" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="Select Your Table"
+                    android:textColor="#000000"
+                    android:textSize="24sp"
+                    android:textStyle="bold" />
+
+            </LinearLayout>
+
+            <!-- Cafe Name -->
+
+            <TextView
+                android:id="@+id/txtCafeName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:text="Brew and Beans"
+                android:textColor="#666666"
+                android:textSize="16sp" />
+
+            <!-- Legend -->
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:gravity="center"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="18dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:background="@drawable/circle_available" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:text="Available" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="18dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:background="@drawable/circle_selected" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:text="Selected" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <View
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:background="@drawable/circle_unavailable" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:text="Unavailable" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <!-- Table Grid -->
+
+            <GridLayout
+                android:id="@+id/gridTable"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="25dp"
+                android:columnCount="4"
+                android:alignmentMode="alignMargins"
+                android:useDefaultMargins="false">
+
+                <Button
+                    android:id="@+id/btnT1"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T1"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT2"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T2"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT3"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T3"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT4"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T4"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT5"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T5"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT6"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T6"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT7"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T7"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT8"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T8"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT9"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T9"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT10"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T10"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT11"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T11"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT12"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T12"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT13"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T13"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT14"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T14"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT15"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T15"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+                <Button
+                    android:id="@+id/btnT16"
+                    android:layout_width="78dp"
+                    android:layout_height="78dp"
+                    android:layout_margin="6dp"
+                    android:background="@drawable/table_available"
+                    android:gravity="center"
+                    android:padding="0dp"
+                    android:text="T16"
+                    android:textAllCaps="false"
+                    android:textColor="#000000"
+                    android:textSize="14sp"
+                    android:textStyle="bold"/>
+
+
+            </GridLayout>
+
+            <!-- Selected Table -->
+
+            <TextView
+                android:id="@+id/txtSelectedTable"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:padding="15dp"
+                android:text="You selected : None"
+                android:textColor="#000000"
+                android:textSize="16sp"
+                android:background="@drawable/edit_text_background"/>
+
+            <!-- Confirm Button -->
+
+            <Button
+                android:id="@+id/btnConfirmBooking"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:layout_marginTop="20dp"
+                android:text="Confirm Booking"
+                android:textAllCaps="false"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
